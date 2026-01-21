@@ -127,6 +127,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+data/Memoire_CISSE_BANGALY.pdf/
 
 # Spyder project settings
 .spyderproject

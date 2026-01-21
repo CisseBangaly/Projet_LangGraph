@@ -8,6 +8,7 @@ load_dotenv()
 
 SYSYEM_MESSAGE="""
 You are a helpful assistant that can use tools to answer questions.
+response only in french.
 """
 
 def run_agent_reasoning(state: MessagesState) -> MessagesState:
